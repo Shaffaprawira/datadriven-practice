@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/shaffaprawira), committed 
 | [The Forward Fill](./practice/python/the-forward-fill) | Python | Easy | 2026-10-25 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-10-24 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-10-24 |
-| [The Window Cleaner](./practice/python/the-window-cleaner) | Python | Medium | 2026-10-20 |
+| [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-10-20 |
 
 <!-- datadriven:index:end -->
 
